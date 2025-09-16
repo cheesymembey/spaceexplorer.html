@@ -1,0 +1,29 @@
+body {
+    font-family: 'Fantasy',sans-serif;
+    background-color: black;
+    color: azure;
+}
+
+h1{
+    color: rgb(red, green, blue);
+}
+
+/*attribute selector*/
+a{
+    color: color-mix(in hsl shorter hue, color percentage, color percentage);
+    text-decoration: azure;
+}
+
+a:hover {
+    color:blueviolet
+}
+
+/*child selector*/
+ul>li{
+    font-weight: bold;
+}
+
+/*sibling selector*/
+h1 + p{
+    background-color: black;
+}
